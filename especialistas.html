@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Clínica de Saúde Integral - Especialistas</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #defadd;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background: #008f1a;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        /* MAIN */
+        main {
+            padding: 30px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 30px;
+            color: #008f1a;
+        }
+
+        /* TABELA */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        th, td {
+            padding: 14px;
+            text-align: left;
+        }
+        th {
+            background-color: #008f1a;
+            color: white;
+            font-size: 16px;
+        }
+        tr:nth-child(even) {
+            background-color: #ffffff;
+        }
+        tr:hover {
+            background: #ffffff;
+            transition: 0.3s;
+        }
+
+        /* FOTOS DOS MÉDICOS */
+        .doc-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .doc-info img {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #008f1a;
+        }
+
+        /* LINKS */
+        a {
+            color: #008f1a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* ASIDE */
+        aside {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            margin-top: 30px;
+        }
+        aside h2 {
+            margin-top: 0;
+            color: #008f1a;
+        }
+        meter, progress {
+            width: 100%;
+            margin-top: 5px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #019650b6;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-size: 14px;
+            margin-top: 40px;
+            border-top: 3px solid #008f1a;
+        }
+
+        /* RESPONSIVIDADE */
+        @media (max-width: 768px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+            tr {
+                margin-bottom: 15px;
+                background: #defadd;
+                border-radius: 10px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+                padding: 12px;
+            }
+            th {
+                display: none;
+            }
+            td {
+                display: flex;
+                justify-content: space-between;
+                padding: 8px 10px;
+                border: none;
+            }
+            td::before {
+                content: attr(data-label);
+                font-weight: bold;
+                color: #008f1a;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div><strong>Clínica de Saúde Integral</strong></div>
+            <div>
+                <a href="index.html">Início</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="especialistas.html">Especialistas</a>
+                <a href="agendamento.html">Agendamento</a>
+                <a href="sobre.html">Sobre</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Nossos Especialistas</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Especialidade</th>
+                    <th>Experiência</th>
+                    <th>Consultas</th>
+                    <th>Contato</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="Nome">
+                        <div class="doc-info">
+                            <img src="https://media.istockphoto.com/id/2207618864/pt/foto/portrait-of-male-medical-professional-in-lab-coat-with-hands-in-pockets-standing-on-white.jpg?s=612x612&w=0&k=20&c=JfBtagd7AzfB8srn9vohmhHcSTboqNQwUm5qHbRt408=" alt="Dr. Carlos Silva">
+                            Dr. Carlos Silva
+                        </div>
+                    </td>
+                    <td data-label="Especialidade">Cardiologia</td>
+                    <td data-label="Experiência">20 anos</td>
+                    <td data-label="Consultas">R$ 250</td>
+                    <td data-label="Contato"><a href="agendamento.html">Agendar</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Nome">
+                        <div class="doc-info">
+                            <img src="https://media.istockphoto.com/id/2167452336/pt/foto/medicine-healthcare-and-people-concept-doctor-practitioner-at-hospital-confident-practitioner.jpg?s=612x612&w=0&k=20&c=wkQno-Pqys4eZJIeMwyyJIsfuxt1kogBQ8upbVm6bDg=" alt="Dra. Ana Souza">
+                            Dra. Ana Souza
+                        </div>
+                    </td>
+                    <td data-label="Especialidade">Pediatria</td>
+                    <td data-label="Experiência">15 anos</td>
+                    <td data-label="Consultas">R$ 200</td>
+                    <td data-label="Contato"><a href="agendamento.html">Agendar</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Nome">
+                        <div class="doc-info">
+                            <img src="https://media.istockphoto.com/id/1015934628/pt/foto/portrait-of-the-professional-surgeon-looking-into-camera-and-smiling-after-successful.jpg?s=612x612&w=0&k=20&c=AEPac8E0IpikT55FXDBEp95f9BkdxlD6QueZYUImTIQ=" alt="Dr. João Oliveira">
+                            Dr. João Oliveira
+                        </div>
+                    </td>
+                    <td data-label="Especialidade">Ortopedia</td>
+                    <td data-label="Experiência">18 anos</td>
+                    <td data-label="Consultas">R$ 300</td>
+                    <td data-label="Contato"><a href="agendamento.html">Agendar</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <aside>
+            <h2>Indicadores</h2>
+            <p>Disponibilidade: <meter min="0" max="100" value="80">80%</meter></p>
+            <p>Vagas preenchidas: <progress max="100" value="40">40%</progress></p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Clínica de Saúde Integral. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

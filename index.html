@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Clínica de Saúde Integral - Início</title>
+  <style>
+    /* 🎨 Paleta */
+    :root {
+      --cor-primaria: #008f1a;
+      --cor-secundaria: #019650b6;
+      --cor-destaque: #2c9c00;
+      --cor-fundo: #defadd;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: var(--cor-fundo);
+      color: #000;
+      line-height: 1.6;
+    }
+
+    /* 🔝 Cabeçalho */
+    header {
+      background: var(--cor-primaria);
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    }
+    nav strong {
+      font-size: 1.2rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    /* 🖼️ Hero Section */
+    section.hero {
+      text-align: center;
+      padding: 70px 20px;
+      background: linear-gradient(rgb(59, 131, 1), rgba(136, 177, 120, 0.862)),
+                  url('https://images.unsplash.com/photo-1588776814546-5e7e2bb9acdd?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      color: white;
+      border-radius: 0 0 20px 20px;
+      animation: fadeIn 1.5s ease;
+    }
+    section.hero h1 {
+      font-size: 36px;
+      margin-bottom: 15px;
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.4);
+    }
+    section.hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--cor-secundaria);
+      color: white;
+      padding: 12px 24px;
+      margin: 10px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: all 0.3s ease-in-out;
+    }
+    .btn:hover {
+      background: var(--cor-destaque);
+      color: var(--cor-primaria);
+      transform: scale(1.05);
+    }
+
+    /* 📑 Sessões */
+    main section {
+      padding: 50px 20px;
+      margin: 20px auto;
+      max-width: 1100px;
+    }
+
+    /* 📌 Cards de valores */
+    .valores {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeIn 1s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: var(--cor-primaria);
+    }
+    .card p {
+      font-size: 16px;
+    }
+
+    /* ⚪ Rodapé */
+    footer {
+      background: var(--cor-secundaria);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 30px;
+      border-top: 3px solid var(--cor-destaque);
+    }
+
+    /* 🎭 Animações */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 🔝 Cabeçalho -->
+  <header>
+    <nav>
+      <div><strong>Clínica de Saúde Integral</strong></div>
+      <div>
+        <a href="index.html">Início</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="especialistas.html">Especialistas</a>
+        <a href="agendamento.html">Agendamento</a>
+        <a href="sobre.html">Sobre</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 🖼️ Hero -->
+  <main>
+    <section class="hero">
+      <h1>Cuide da sua saúde com o melhor atendimento</h1>
+      <p>Serviços médicos de alta qualidade, com profissionais qualificados e tecnologia de ponta.</p>
+      <div>
+        <a href="servicos.html" class="btn">Conheça nossos Serviços</a>
+        <a href="especialistas.html" class="btn">Conheça nossos Especialistas</a>
+      </div>
+    </section>
+
+    <!-- 📌 Valores -->
+    <section>
+      <div class="valores">
+        <div class="card">
+          <h3>Qualidade</h3>
+          <p>Atendimento personalizado e serviços de excelência.</p>
+        </div>
+        <div class="card">
+          <h3>Confiança</h3>
+          <p>Profissionais renomados e equipamentos modernos.</p>
+        </div>
+        <div class="card">
+          <h3>Conveniência</h3>
+          <p>Agendamento online, rápido e simplificado.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ⚪ Rodapé -->
+  <footer>
+    <p>&copy; 2025 Clínica de Saúde Integral. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

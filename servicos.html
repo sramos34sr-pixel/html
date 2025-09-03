@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Clínica de Saúde Integral - Serviços</title>
+  <style>
+    :root {
+      --primary: #008f1a;
+      --primary-dark: #008f1a;
+      --secondary: #019650b6;
+      --light: #defadd;
+      --card-bg: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: var(--cor-fundo);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--primary-dark);
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s, transform 0.2s;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+      transform: scale(1.05);
+    }
+
+    main {
+      padding: 30px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 40px;
+      color: var(--primary-dark);
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+    }
+
+    .service-card {
+      background: var(--card-bg);
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .service-card div {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .service-card span {
+      display: block;
+      margin: 4px 0;
+      font-weight: bold;
+      color: var(--primary-dark);
+    }
+
+    .service-card p {
+      padding: 0 15px 15px;
+      font-size: 16px;
+      color: #444;
+      text-align: center;
+    }
+
+    .service-card details {
+      margin: 0 15px 15px;
+      border-top: 1px solid #ddd;
+      padding-top: 10px;
+    }
+
+    .service-card details summary {
+      cursor: pointer;
+      font-weight: bold;
+      color: var(--primary);
+      transition: color 0.3s;
+    }
+
+    .service-card details summary:hover {
+      color: var(--secondary);
+    }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 40px;
+      border-top: 3px solid var(--secondary);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div><strong>Clínica de Saúde Integral</strong></div>
+      <div>
+        <a href="index.html">Início</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="especialistas.html">Especialistas</a>
+        <a href="agendamento.html">Agendamento</a>
+        <a href="sobre.html">Sobre</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Serviços Disponíveis</h1>
+
+    <div class="service-grid">
+      <div class="service-card">
+        <img src="https://media.istockphoto.com/id/2147705600/pt/foto/doctor-holding-clipboard-consulting-child.jpg?s=612x612&w=0&k=20&c=8fBkV8B_hkxH9jqjD4d_1nYlacBlzwuf292sqkzozio=" alt="Consultas Médicas">
+        <div>
+          <span>Consultas Médicas</span>
+          <span>Atendimento Personalizado</span>
+        </div>
+        <p>Agendamento fácil e consulta com especialistas qualificados.</p>
+        <details>
+          <summary>Mais informações</summary>
+          <p>Disponível de segunda a sexta, das 8h às 20h, e aos sábados até as 14h.</p>
+        </details>
+      </div>
+
+      <div class="service-card">
+        <img src="https://media.istockphoto.com/id/2166352695/pt/foto/detail-of-blood-collection-tube.jpg?s=612x612&w=0&k=20&c=Yrqz7Ze22UY8oqqBROibmq6-w1NTxdSiWDyXnnhrog4=" alt="Exames Laboratoriais">
+        <div>
+          <span>Exames Laboratoriais</span>
+          <span>Resultados Rápidos</span>
+        </div>
+        <p>Ampla gama de exames com resultados confiáveis e rápidos.</p>
+        <details>
+          <summary>Mais informações</summary>
+          <p>Resultados disponíveis em até 24 horas para a maioria dos exames.</p>
+        </details>
+      </div>
+
+      <div class="service-card">
+        <img src="https://media.istockphoto.com/id/1275071476/pt/foto/surgery-operation-senior-male-surgeon-in-operating-room-with-surgery-equipment.jpg?s=612x612&w=0&k=20&c=WgKrBOhwrTs8CGPFMhKRFpRPzZC1Yl3BtSqSvz9O-Y4=" alt="Cirurgias">
+        <div>
+          <span>Cirurgias</span>
+          <span>Equipe Especializada</span>
+        </div>
+        <p>Procedimentos cirúrgicos realizados por uma equipe altamente qualificada.</p>
+        <details>
+          <summary>Mais informações</summary>
+          <p>Inclui pós-operatório com acompanhamento intensivo.</p>
+        </details>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Clínica de Saúde Integral. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

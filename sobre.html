@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica de Saúde Integral - Sobre</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: #defadd; 
+            color: #333; 
+        }
+        header {
+            background: #008f1a; 
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ffd700; 
+        }
+        main {
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #008f1a; 
+        }
+        article {
+            background: #ffffff; 
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            margin-top: 0;
+            color: #008f1a; 
+        }
+        p, blockquote {
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        blockquote {
+            background: #008f1a; 
+            color: white;
+            padding: 10px 20px;
+            border-left: 5px solid #ffd700;
+        }
+        /* Cards da equipe */
+        .team {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .team-member {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 15px;
+            text-align: center;
+            width: 250px;
+        }
+        .team-member img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        .team-member h3 {
+            margin: 10px 0 5px;
+            color: #008f1a; 
+        }
+        .team-member p {
+            margin: 0;
+            font-size: 14px;
+            color: #333;
+        }
+        address {
+            font-style: normal;
+            margin-top: 20px;
+        }
+        address small {
+            display: block;
+            margin-top: 10px;
+        }
+        footer {
+            background: #008f1a; 
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            margin-top: 20px;
+            border-top: 2px solid #ffd700; 
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div><strong>Clínica de Saúde Integral</strong></div>
+            <div>
+                <a href="index.html">Início</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="especialistas.html">Especialistas</a>
+                <a href="agendamento.html">Agendamento</a>
+                <a href="sobre.html">Sobre</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h1>Quem Somos</h1>
+        <article>
+            <p>Somos uma clínica fundada em <time datetime="2015-01-01">2015</time>, com o objetivo de oferecer saúde integral e humanizada.</p>
+            <blockquote>
+                Nossa missão é oferecer saúde integral com excelência e humanidade.
+            </blockquote>
+        </article>
+
+        <article aria-label="Equipe">
+            <h2>Equipe</h2>
+            <div class="team">
+                <div class="team-member">
+                    <img src="https://media.istockphoto.com/id/1015934628/pt/foto/portrait-of-the-professional-surgeon-looking-into-camera-and-smiling-after-successful.jpg?s=612x612&w=0&k=20&c=AEPac8E0IpikT55FXDBEp95f9BkdxlD6QueZYUImTIQ=" alt="Dr. João Oliveira">
+                    <h3>Dr. João Oliveira</h3>
+                    <p>Diretor - Ortopedia</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://media.istockphoto.com/id/2167452336/pt/foto/medicine-healthcare-and-people-concept-doctor-practitioner-at-hospital-confident-practitioner.jpg?s=612x612&w=0&k=20&c=wkQno-Pqys4eZJIeMwyyJIsfuxt1kogBQ8upbVm6bDg=" alt="Dra. Ana Souza">
+                    <h3>Dra. Ana Souza</h3>
+                    <p>Coordenadora Médica - Pediatria</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://media.istockphoto.com/id/1798442028/pt/foto/portrait-nurse-and-receptionist-at-hospital-on-a-computer-working-at-her-desk-or-table-in-an.jpg?s=612x612&w=0&k=20&c=6xgLS6-ukEcJdHox-1haVePWSW5yu43cLTdyzlvaBC0=" alt="Ana Costa">
+                    <h3>Ana Costa</h3>
+                    <p>Atendimento ao Paciente</p>
+                </div>
+            </div>
+        </article>
+
+        <article aria-label="Contato institucional">
+            <h2>Contato Institucional</h2>
+            <address>
+                Av. Barao de Maruim, 1111, Aracaju/SE <br>
+                atendimento@clinicasaude.com<br>
+                <small>Atendimento de <time datetime="08:00">08h</time> às 18h</small>
+            </address>
+        </article>
+    </main>
+    <footer>
+        <p>&copy; 2025 Clínica de Saúde Integral. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

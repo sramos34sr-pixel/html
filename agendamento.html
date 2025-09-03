@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Clínica de Saúde Integral - Agendamento</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #defadd; /* Cor de fundo alterada */
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #008f1a; /* Verde escuro */
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffd700; /* Dourado */
+        }
+
+        main {
+            padding: 30px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: #008f1a; /* Verde escuro */
+        }
+
+        form {
+            max-width: 650px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 25px 30px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #008f1a; /* Verde escuro */
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 18px;
+            border: 1px solid #ccd;
+            border-radius: 8px;
+            font-size: 15px;
+            transition: all 0.3s ease;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #008f1a; /* Verde escuro */
+            box-shadow: 0 0 6px rgba(0, 95, 191, 0.3);
+        }
+
+        .row {
+            display: flex;
+            gap: 15px;
+        }
+
+        .row div {
+            flex: 1;
+        }
+
+        button {
+            padding: 12px 20px;
+            margin: 8px 5px 0 0;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button[type="submit"] {
+            background: #008f1a; /* Verde escuro */
+            color: white;
+        }
+
+        button[type="submit"]:hover {
+            background: #005fbf; /* Azul mais escuro */
+        }
+
+        button[type="reset"] {
+            background: #ffd700; /* Dourado */
+            color: #333;
+        }
+
+        button[type="reset"]:hover {
+            background: #e0b400; /* Dourado mais escuro */
+        }
+
+        footer {
+            background: #008f1a; /* Verde escuro */
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            margin-top: 30px;
+            border-top: 2px solid #ffd700; /* Dourado */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div><strong>Clínica de Saúde Integral</strong></div>
+            <div>
+                <a href="index.html">Início</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="especialistas.html">Especialistas</a>
+                <a href="agendamento.html">Agendamento</a>
+                <a href="sobre.html">Sobre</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Agendamento de Consulta</h1>
+        <form>
+            <label for="nome">Nome Completo *</label>
+            <input id="nome" name="nome" placeholder="Ex.: João Silva" required>
+
+            <label for="email">E-mail *</label>
+            <input id="email" name="email" type="email" placeholder="joao@email.com" required>
+
+            <div class="row">
+                <div>
+                    <label for="telefone">Telefone</label>
+                    <input id="telefone" name="telefone" placeholder="(11) 99999-9999">
+                </div>
+                <div>
+                    <label for="cidade">Cidade/UF</label>
+                    <input id="cidade" name="cidade" placeholder="Ex.: São Paulo/SP">
+                </div>
+            </div>
+
+            <label for="especialista">Especialista *</label>
+            <select name="especialista" id="especialista" required>
+                <option value="">Selecione...</option>
+                <option>Dr. João Oliveira - Ortopedia</option>
+                <option>Dra. Ana Souza - Pediatria</option>
+                <option>Dr. Carlos Silva - Cardiologia</option>
+            </select>
+
+            <label for="data">Data desejada *</label>
+            <input id="data" name="data" type="date" required>
+
+            <label for="mensagem">Observações</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Preferências, restrições alimentares, etc."></textarea>
+
+            <div>
+                <button type="reset">Limpar</button>
+                <button type="submit">Enviar</button>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Clínica de Saúde Integral. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
